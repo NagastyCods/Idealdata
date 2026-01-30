@@ -1,0 +1,236 @@
+[
+  {
+    "id": "mtn-1gb-daily",
+    "carrier": "MTN",
+    "name": "1GB Daily",
+    "data": "1GB",
+    "validity": "1 day",
+    "price": 3.5,
+    "currency": "GHS"
+  },
+  {
+    "id": "mtn-2gb-daily",
+    "carrier": "MTN",
+    "name": "2GB Daily",
+    "data": "2GB",
+    "validity": "1 day",
+    "price": 5,
+    "currency": "GHS"
+  },
+  {
+    "id": "mtn-1gb-weekly",
+    "carrier": "MTN",
+    "name": "1GB Weekly",
+    "data": "1GB",
+    "validity": "7 days",
+    "price": 8,
+    "currency": "GHS"
+  },
+  {
+    "id": "mtn-2gb-weekly",
+    "carrier": "MTN",
+    "name": "2GB Weekly",
+    "data": "2GB",
+    "validity": "7 days",
+    "price": 12,
+    "currency": "GHS"
+  },
+  {
+    "id": "mtn-5gb-weekly",
+    "carrier": "MTN",
+    "name": "5GB Weekly",
+    "data": "5GB",
+    "validity": "7 days",
+    "price": 22,
+    "currency": "GHS"
+  },
+  {
+    "id": "mtn-1gb-monthly",
+    "carrier": "MTN",
+    "name": "1GB Monthly",
+    "data": "1GB",
+    "validity": "30 days",
+    "price": 15,
+    "currency": "GHS"
+  },
+  {
+    "id": "mtn-2gb-monthly",
+    "carrier": "MTN",
+    "name": "2GB Monthly",
+    "data": "2GB",
+    "validity": "30 days",
+    "price": 25,
+    "currency": "GHS"
+  },
+  {
+    "id": "mtn-5gb-monthly",
+    "carrier": "MTN",
+    "name": "5GB Monthly",
+    "data": "5GB",
+    "validity": "30 days",
+    "price": 45,
+    "currency": "GHS"
+  },
+  {
+    "id": "mtn-10gb-monthly",
+    "carrier": "MTN",
+    "name": "10GB Monthly",
+    "data": "10GB",
+    "validity": "30 days",
+    "price": 80,
+    "currency": "GHS"
+  },
+  {
+    "id": "mtn-20gb-monthly",
+    "carrier": "MTN",
+    "name": "20GB Monthly",
+    "data": "20GB",
+    "validity": "30 days",
+    "price": 150,
+    "currency": "GHS"
+  },
+  {
+    "id": "airteltigo-500mb-daily",
+    "carrier": "AirtelTigo",
+    "name": "500MB Daily",
+    "data": "500MB",
+    "validity": "1 day",
+    "price": 2,
+    "currency": "GHS"
+  },
+  {
+    "id": "airteltigo-1gb-daily",
+    "carrier": "AirtelTigo",
+    "name": "1GB Daily",
+    "data": "1GB",
+    "validity": "1 day",
+    "price": 3,
+    "currency": "GHS"
+  },
+  {
+    "id": "airteltigo-1gb-weekly",
+    "carrier": "AirtelTigo",
+    "name": "1GB Weekly",
+    "data": "1GB",
+    "validity": "7 days",
+    "price": 7,
+    "currency": "GHS"
+  },
+  {
+    "id": "airteltigo-2gb-weekly",
+    "carrier": "AirtelTigo",
+    "name": "2GB Weekly",
+    "data": "2GB",
+    "validity": "7 days",
+    "price": 11,
+    "currency": "GHS"
+  },
+  {
+    "id": "airteltigo-1gb-monthly",
+    "carrier": "AirtelTigo",
+    "name": "1GB Monthly",
+    "data": "1GB",
+    "validity": "30 days",
+    "price": 14,
+    "currency": "GHS"
+  },
+  {
+    "id": "airteltigo-2gb-monthly",
+    "carrier": "AirtelTigo",
+    "name": "2GB Monthly",
+    "data": "2GB",
+    "validity": "30 days",
+    "price": 24,
+    "currency": "GHS"
+  },
+  {
+    "id": "airteltigo-5gb-monthly",
+    "carrier": "AirtelTigo",
+    "name": "5GB Monthly",
+    "data": "5GB",
+    "validity": "30 days",
+    "price": 42,
+    "currency": "GHS"
+  },
+  {
+    "id": "airteltigo-10gb-monthly",
+    "carrier": "AirtelTigo",
+    "name": "10GB Monthly",
+    "data": "10GB",
+    "validity": "30 days",
+    "price": 75,
+    "currency": "GHS"
+  },
+  {
+    "id": "telecel-500mb-daily",
+    "carrier": "Telecel",
+    "name": "500MB Daily",
+    "data": "500MB",
+    "validity": "1 day",
+    "price": 2.5,
+    "currency": "GHS"
+  },
+  {
+    "id": "telecel-1gb-daily",
+    "carrier": "Telecel",
+    "name": "1GB Daily",
+    "data": "1GB",
+    "validity": "1 day",
+    "price": 3.5,
+    "currency": "GHS"
+  },
+  {
+    "id": "telecel-1gb-weekly",
+    "carrier": "Telecel",
+    "name": "1GB Weekly",
+    "data": "1GB",
+    "validity": "7 days",
+    "price": 7.5,
+    "currency": "GHS"
+  },
+  {
+    "id": "telecel-2gb-weekly",
+    "carrier": "Telecel",
+    "name": "2GB Weekly",
+    "data": "2GB",
+    "validity": "7 days",
+    "price": 12,
+    "currency": "GHS"
+  },
+  {
+    "id": "telecel-1gb-monthly",
+    "carrier": "Telecel",
+    "name": "1GB Monthly",
+    "data": "1GB",
+    "validity": "30 days",
+    "price": 14,
+    "currency": "GHS"
+  },
+  {
+    "id": "telecel-2gb-monthly",
+    "carrier": "Telecel",
+    "name": "2GB Monthly",
+    "data": "2GB",
+    "validity": "30 days",
+    "price": 24,
+    "currency": "GHS"
+  },
+  {
+    "id": "telecel-5gb-monthly",
+    "carrier": "Telecel",
+    "name": "5GB Monthly",
+    "data": "5GB",
+    "validity": "30 days",
+    "price": 44,
+    "currency": "GHS"
+  },
+  {
+    "id": "telecel-10gb-monthly",
+    "carrier": "Telecel",
+    "name": "10GB Monthly",
+    "data": "10GB",
+    "validity": "30 days",
+    "price": 78,
+    "currency": "GHS"
+  }
+]

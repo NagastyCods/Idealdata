@@ -1,0 +1,18 @@
+{
+  "name": "idealdata",
+  "version": "1.0.0",
+  "description": "Data bundle marketplace for MTN, AirtelTigo & Telecel in Ghana",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["data", "bundles", "ghana", "mtn", "airteltigo", "telecel"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  }
+}

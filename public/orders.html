@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders — IdealData</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/orders.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <span class="logo-icon">◆</span>
+        <span>IdealData</span>
+      </a>
+      <nav class="nav">
+        <a href="/">Bundles</a>
+        <a href="/orders">My orders</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="orders-main">
+    <div class="container">
+      <h1>My orders</h1>
+      <p class="orders-sub">Enter your Ghana phone number to view orders and status.</p>
+
+      <form id="ordersForm" class="orders-form">
+        <div class="form-group">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" placeholder="0XX XXX XXXX" required>
+        </div>
+        <button type="submit" class="btn btn-primary" id="fetchBtn">View orders</button>
+      </form>
+
+      <div id="paymentMessage" class="payment-message hidden"></div>
+
+      <div id="ordersSection" class="orders-section hidden">
+        <h2>Your orders</h2>
+        <div id="ordersList" class="orders-list"></div>
+      </div>
+
+      <div id="ordersEmpty" class="orders-empty hidden">
+        <p>No orders found for this number.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© IdealData · Data bundles for MTN, AirtelTigo & Telecel in Ghana.</p>
+    </div>
+  </footer>
+
+  <script src="js/orders.js"></script>
+</body>
+</html>
